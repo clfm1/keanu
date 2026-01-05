@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth bg-black">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TERMINAL PRO CIEL | Par Keanu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.29/dist/unicornStudio.umd.js"></script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+  <script>
+    // Initialize UnicornStudio after load
+    window.onload = function () {
+      if (window.UnicornStudio) {
+        UnicornStudio.init();
+      }
+    };
+  </script>
+</body>
+
+</html>
