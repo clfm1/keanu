@@ -107,7 +107,7 @@ function App() {
         <div className="relative z-10 flex flex-col items-center">
           {/* Badge */}
           <div className="mb-8 px-4 py-2 glass-panel rounded-full">
-            <span className="text-[10px] uppercase tracking-widest text-[#0A8F6A] font-medium">Projet Terminal Pro Ciel • Par Keanu</span>
+            <span className="text-[10px] uppercase tracking-widest text-[#0A8F6A] font-medium">Projet Terminal Pro Ciel • Par CodeDoxys</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-medium text-white tracking-tighter mb-8 max-w-5xl mx-auto leading-[0.95] drop-shadow-2xl">
@@ -119,7 +119,7 @@ function App() {
           </h1>
 
           <p className="text-neutral-400 text-sm md:text-base max-w-xl mx-auto mb-12 leading-relaxed font-light tracking-wide">
-            J'ai voulu créer quelque chose de différent. Un mood unique, une atmosphère immersive qui repousse les limites du design web traditionnel. Bienvenue dans mon univers.
+            Nous avons voulu créer quelque chose de différent. Un mood unique, une atmosphère immersive qui repousse les limites du design web traditionnel. Bienvenue dans notre univers.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto items-center justify-center">
@@ -160,7 +160,7 @@ function App() {
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
           <div className="reveal space-y-8">
             <h2 className="text-3xl md:text-4xl font-medium text-white tracking-tighter">
-              Ma Vision Créative.
+              Notre Vision Créative.
             </h2>
             <div className="space-y-8">
               <div className="flex items-start gap-5 group">
@@ -170,7 +170,7 @@ function App() {
                     Sortir des Sentiers Battus
                   </h4>
                   <p className="text-neutral-500 text-sm font-light leading-relaxed">
-                    Je ne voulais pas créer un site classique. Mon objectif était de transporter le visiteur dans une expérience visuelle unique, avec une ambiance qui marque les esprits.
+                    Nous ne voulions pas créer un site classique. Notre objectif était de transporter le visiteur dans une expérience visuelle unique, avec une ambiance qui marque les esprits.
                   </p>
                 </div>
               </div>
@@ -181,7 +181,7 @@ function App() {
                     Un Mood Immersif
                   </h4>
                   <p className="text-neutral-400 text-sm font-light leading-relaxed">
-                    Chaque détail compte : les animations fluides, les effets de verre, les dégradés subtils. J'ai voulu créer une atmosphère qui respire le professionnalisme et l'innovation.
+                    Chaque détail compte : les animations fluides, les effets de verre, les dégradés subtils. Nous avons voulu créer une atmosphère qui respire le professionnalisme et l'innovation.
                   </p>
                 </div>
               </div>
@@ -199,7 +199,7 @@ function App() {
             <div className="flex items-center gap-3 relative z-10">
               <div className="w-6 h-px bg-[#0A8F6A]"></div>
               <span className="text-[10px] uppercase tracking-[0.2em] text-[#0A8F6A] font-semibold">
-                Keanu — Créateur
+                CodeDoxys — Créateurs
               </span>
             </div>
           </div>
@@ -270,7 +270,7 @@ function App() {
               Outils &amp; Technologies
             </h2>
             <p className="text-neutral-500 text-sm">
-              Les technologies que j'ai utilisées pour créer cette expérience.
+              Les technologies que nous avons utilisées pour créer cette expérience.
             </p>
           </div>
 
@@ -535,7 +535,7 @@ function App() {
       <section id="processus" className="py-32 px-6 border-t border-white/5 bg-neutral-900/10 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl font-medium text-white tracking-tight mb-16 text-center reveal">
-            Mon Processus Créatif
+            Notre Processus Créatif
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
@@ -599,17 +599,17 @@ function App() {
             Merci d'avoir exploré ce projet.
           </h2>
           <p className="text-neutral-400 mb-16 text-sm font-light max-w-xl mx-auto leading-relaxed">
-            Ce projet Terminal Pro Ciel représente des heures de travail, d'apprentissage et de passion. J'espère que vous avez apprécié l'expérience autant que j'ai aimé la créer.
+            Ce projet Terminal Pro Ciel représente des heures de travail, d'apprentissage et de passion. Nous espérons que vous avez apprécié l'expérience autant que nous avons aimé la créer.
           </p>
 
           <div className="glass-panel p-8 rounded-2xl mb-12">
             <div className="flex flex-col md:flex-row items-center justify-center gap-8">
               <div className="text-center">
                 <div className="w-20 h-20 rounded-full bg-gradient-to-br from-[#0A8F6A] to-[#065c45] flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-white">
-                  K
+                  C
                 </div>
-                <h3 className="text-white font-medium text-lg">Keanu</h3>
-                <p className="text-neutral-500 text-xs uppercase tracking-widest mt-1">Créateur &amp; Développeur</p>
+                <h3 className="text-white font-medium text-lg">CodeDoxys</h3>
+                <p className="text-neutral-500 text-xs uppercase tracking-widest mt-1">Créateurs &amp; Développeurs</p>
               </div>
               <div className="h-px w-full md:h-16 md:w-px bg-white/10"></div>
               <div className="text-left space-y-3">
@@ -690,13 +690,13 @@ function App() {
                 onClick={() => toggleAccordion('faq3')}
                 className="w-full flex items-center justify-between p-5 text-left text-sm font-medium text-white hover:bg-white/5 transition-colors"
               >
-                Qu'as-tu appris avec ce projet ?
+                Qu'avez-vous appris avec ce projet ?
                 <ChevronDown className={`w-4 h-4 transition-transform text-neutral-500 ${activeFaq === 'faq3' ? 'rotate-180' : ''}`} />
               </button>
               <div className={`accordion-content ${activeFaq === 'faq3' ? 'open' : ''}`}>
                 <div className="overflow-hidden">
                   <div className="p-5 pt-0 text-sm text-neutral-400 font-light leading-relaxed">
-                    J'ai énormément appris sur les techniques modernes de CSS comme backdrop-filter, les animations performantes, et l'importance de la cohérence visuelle. Ce projet m'a aussi permis de développer ma créativité et ma patience.
+                    Nous avons énormément appris sur les techniques modernes de CSS comme backdrop-filter, les animations performantes, et l'importance de la cohérence visuelle. Ce projet nous a aussi permis de développer notre créativité et notre patience.
                   </div>
                 </div>
               </div>
@@ -714,7 +714,7 @@ function App() {
           TERMINAL PRO CIEL
         </p>
         <p className="text-[10px] text-neutral-600 mb-2">
-          Un projet par Keanu
+          Un projet par CodeDoxys
         </p>
         <p className="text-[10px] text-neutral-700 mb-10">
           © 2024 — Tous droits réservés
